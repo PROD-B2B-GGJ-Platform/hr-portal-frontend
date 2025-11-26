@@ -1,0 +1,27 @@
+﻿apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hr-portal-frontend
+  namespace: frontend-cluster
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: hr-portal-frontend
+  template:
+    metadata:
+      labels:
+        app: hr-portal-frontend
+    spec:
+      containers:
+      - name: hr-portal-frontend
+        image: ghcr.io/prod-b2b-ggj-platform/hr-portal-frontend:10.0.0.1
+        ports:
+        - containerPort: 3024
+        resources:
+          requests:
+            memory: "128Mi"
+            cpu: "100m"
+          limits:
+            memory: "256Mi"
+            cpu: "200m"
