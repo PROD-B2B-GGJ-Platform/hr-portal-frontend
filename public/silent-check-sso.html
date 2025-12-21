@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GoGrabJob - SSO Check</title>
+</head>
+<body>
+  <!--
+    GoGrabJob B2B Platform - Silent SSO Check
+    Reference: PLATFORM_NORTH_STAR.md Section 5.4
+    
+    This file enables silent SSO check without showing Keycloak login page.
+    Copy this file to each frontend's public/ directory.
+    
+    Frontends:
+    - recruiter-portal-frontend/public/silent-check-sso.html
+    - hr-portal-frontend/public/silent-check-sso.html
+    - employee-portal-frontend/public/silent-check-sso.html
+    - analytics-cluster/workforce-analytics/analytics-portal-frontend/public/silent-check-sso.html
+    - ai-interview-cluster/ai-interview-ui/public/silent-check-sso.html
+  -->
+  <script>
+    parent.postMessage(location.href, location.origin);
+  </script>
+</body>
+</html>
+
