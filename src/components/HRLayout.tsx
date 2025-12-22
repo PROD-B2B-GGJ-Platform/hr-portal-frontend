@@ -3,6 +3,7 @@ import {
   Users, Calendar, DollarSign, Heart, BarChart3, Settings, 
   Briefcase, Clock, FileText, Shield, ChevronRight, Home 
 } from 'lucide-react';
+import { Toaster } from 'sonner';
 
 interface HRLayoutProps {
   children: ReactNode;
@@ -203,6 +204,7 @@ export function HRLayout({ children, currentModule, breadcrumbs, onNavigate }: H
           {children}
         </div>
       </main>
+      <Toaster position="bottom-right" richColors />
     </div>
   );
 }
