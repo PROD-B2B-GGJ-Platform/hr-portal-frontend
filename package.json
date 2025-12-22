@@ -4,7 +4,7 @@
   "description": "HR management portal",
   "type": "module",
   "scripts": {
-    "dev": "vite --port 3024",
+    "dev": "vite --port 3026",
     "build": "tsc && vite build"
   },
   "dependencies": {

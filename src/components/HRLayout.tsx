@@ -1,7 +1,8 @@
 import { ReactNode, useState } from 'react';
 import { 
-  Users, Calendar, DollarSign, Heart, BarChart3, Settings, 
-  Briefcase, Clock, FileText, Shield, ChevronRight, Home 
+  Users, BarChart3, Settings, ChevronRight, Home, 
+  Award, BookOpen, GraduationCap, Target, FileCheck, TrendingUp, Building2,
+  Calendar, DollarSign, Heart, Clock, Briefcase, FileText, Shield
 } from 'lucide-react';
 import { Toaster } from 'sonner';
 
@@ -19,82 +20,50 @@ export function HRLayout({ children, currentModule, breadcrumbs, onNavigate }: H
     { id: 'dashboard', label: 'Dashboard', icon: Home, href: '/dashboard' },
     { 
       id: 'employees', 
-      label: 'Employee Management', 
+      label: 'Employee Master Data', 
       icon: Users, 
-      href: '/employees',
-      children: [
-        { label: 'All Employees', href: '/employees' },
-        { label: 'Departments', href: '/employees/departments' },
-        { label: 'Positions', href: '/employees/positions' },
-      ]
+      href: '/employees'
     },
     { 
-      id: 'leave', 
-      label: 'Leave Management', 
-      icon: Calendar, 
-      href: '/leave',
-      children: [
-        { label: 'Leave Requests', href: '/leave/requests' },
-        { label: 'Leave Balances', href: '/leave/balances' },
-        { label: 'Leave Policies', href: '/leave/policies' },
-      ]
+      id: 'appraisals', 
+      label: 'Appraisals & Reviews', 
+      icon: Award, 
+      href: '/appraisals'
     },
     { 
-      id: 'payroll', 
-      label: 'Payroll', 
-      icon: DollarSign, 
-      href: '/payroll',
-      children: [
-        { label: 'Payroll Processing', href: '/payroll/processing' },
-        { label: 'Salary Structure', href: '/payroll/salary' },
-        { label: 'Payslips', href: '/payroll/payslips' },
-      ]
+      id: 'learning', 
+      label: 'Learning & Development', 
+      icon: BookOpen, 
+      href: '/learning'
     },
     { 
-      id: 'benefits', 
-      label: 'Benefits', 
-      icon: Heart, 
-      href: '/benefits',
-      children: [
-        { label: 'Benefits Enrollment', href: '/benefits/enrollment' },
-        { label: 'Insurance Plans', href: '/benefits/insurance' },
-        { label: 'Wellness Programs', href: '/benefits/wellness' },
-      ]
+      id: 'qualifications', 
+      label: 'Qualifications & Skills', 
+      icon: GraduationCap, 
+      href: '/qualifications'
     },
     { 
-      id: 'attendance', 
-      label: 'Time & Attendance', 
-      icon: Clock, 
-      href: '/attendance'
+      id: 'projects', 
+      label: 'Project Timeline', 
+      icon: Building2, 
+      href: '/projects'
     },
     { 
-      id: 'recruitment', 
-      label: 'Recruitment', 
-      icon: Briefcase, 
-      href: '/recruitment'
-    },
-    { 
-      id: 'performance', 
-      label: 'Performance', 
-      icon: BarChart3, 
-      href: '/performance'
-    },
-    { 
-      id: 'contracts', 
-      label: 'Contracts', 
-      icon: FileText, 
-      href: '/contracts'
+      id: 'succession', 
+      label: 'Succession Planning', 
+      icon: Target, 
+      href: '/succession'
     },
     { 
       id: 'compliance', 
-      label: 'Compliance', 
-      icon: Shield, 
+      label: 'Compliance & Audit', 
+      icon: FileCheck, 
       href: '/compliance'
     },
     { 
       id: 'analytics', 
-      label: 'Analytics', 
-      icon: BarChart3, 
+      label: 'HR Analytics', 
+      icon: TrendingUp, 
       href: '/analytics'
     },
     { 
